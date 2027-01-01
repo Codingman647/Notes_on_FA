@@ -5,3 +5,6 @@
 3. [疏集、第一纲集和第二纲集](topics/03-baire-category.md) · 用有理数集和无理数集辨析七个命题，证明真线性子空间没有内点。
 4. [共鸣定理与逐点收敛](topics/04-uniform-boundedness.md) · 逆算子族的一致有界性、有限支撑数列与完备性。
 5. [Hahn–Banach 定理及其应用](topics/05-hahn-banach.md) · 从一维延拓出发，讨论范数与距离的对偶表示、稠密性判别、坐标泛函、向量值函数的中值定理和广义极限。
+6. [无穷维空间究竟有多大？](topics/06-riesz-lemma.md) · 从可数 Hamel 基与 Riesz 引理出发，证明紧集的疏性及紧算子值域的第一纲性。
+7. [完全有界性、有限 ε 网与紧性](topics/07-total-boundedness.md) · 第一章第 3 题、第三章第 2、3 题，讨论列紧性、一致尾部估计和截断误差的算子范数。
+8. [Hilbert 空间、Riesz 表示定理与变分问题](topics/08-hilbert-variational-problems.md) · 第二章第 7～10、16 题，从表示向量讲到 Dirichlet 问题、范数等价与能量最小化。
