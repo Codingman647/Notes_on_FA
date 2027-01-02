@@ -10,3 +10,4 @@
 8. [Hilbert 空间、Riesz 表示定理与变分问题](topics/08-hilbert-variational-problems.md) · 第二章第 7～10、16 题，从表示向量讲到 Dirichlet 问题、范数等价与能量最小化。
 9. [对偶空间与共轭算子](topics/09-dual-spaces-and-adjoint-operators.md) · 第二章第 25～27 题，从示性函数构造表示测度，讨论共轭算子的范数、自然嵌入与积分核的转置。
 10. [弱收敛、强收敛与算子收敛](topics/10-weak-strong-and-operator-convergence.md) · 第二章第 28～37 题，从标准正交列、左右推移与弱星收敛，到锯齿函数、平移和连续函数列的弱收敛判据。
+11. [线性算子的谱](topics/11-spectrum-of-linear-operators.md) · 第二章第 38～40 题，比较连续函数空间和平方可积函数空间中乘法算子的谱，用值域的正交补与范数下界证明有界自伴算子的谱为实且无剩余谱。
