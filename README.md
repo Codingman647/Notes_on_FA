@@ -8,3 +8,4 @@
 6. [无穷维空间究竟有多大？](topics/06-riesz-lemma.md) · 从可数 Hamel 基与 Riesz 引理出发，证明紧集的疏性及紧算子值域的第一纲性。
 7. [完全有界性、有限 ε 网与紧性](topics/07-total-boundedness.md) · 第一章第 3 题、第三章第 2、3 题，讨论列紧性、一致尾部估计和截断误差的算子范数。
 8. [Hilbert 空间、Riesz 表示定理与变分问题](topics/08-hilbert-variational-problems.md) · 第二章第 7～10、16 题，从表示向量讲到 Dirichlet 问题、范数等价与能量最小化。
+9. [对偶空间与共轭算子](topics/09-dual-spaces-and-adjoint-operators.md) · 第二章第 25～27 题，从示性函数构造表示测度，讨论共轭算子的范数、自然嵌入与积分核的转置。
